@@ -1,0 +1,592 @@
+Act as a world-class creative frontend developer, 3D web designer, UI/UX specialist, motion designer, and software architect.
+
+Your task is to design and develop a complete, production-quality, immersive 3D portfolio website for **Arpit Dhumane**, a Computer Science Engineering student, Full-Stack Developer, and AI/ML enthusiast.
+
+Do not create a generic portfolio template. I want an award-worthy, visually distinctive, futuristic developer portfolio that looks professionally designed and is suitable for showcasing to startup founders, CTOs, recruiters, engineering managers, and internship/full-time hiring teams.
+
+The website must be visually impressive but also fast, responsive, accessible, SEO-friendly, and easy to maintain.
+
+---
+
+## 1. DESIGN DIRECTION
+
+Project name: NEXUS — Arpit Dhumane's Digital Universe
+
+Visual direction:
+- Premium futuristic 3D experience.
+- Space-inspired, dark, immersive environment.
+- Deep midnight navy / near-black background.
+- Electric blue, violet, and cyan accents.
+- Subtle glowing particles and atmospheric lighting.
+- Modern typography with strong visual hierarchy.
+- Glassmorphism used selectively.
+- Smooth animations and interactive 3D elements.
+- Professional, minimal, and visually balanced.
+
+Avoid:
+- Generic Bootstrap-style portfolio templates.
+- Excessive neon effects.
+- Overcrowded layouts.
+- Unnecessary animations.
+- Cartoonish illustrations.
+- Excessive gradients.
+- Huge blocks of text.
+- Fake statistics or fabricated project information.
+
+The portfolio should feel like a combination of a premium technology startup website, an interactive 3D experience, and a modern developer portfolio.
+
+## 2. TECHNOLOGY STACK
+
+Preferred stack:
+
+- React with Vite
+- TypeScript
+- Tailwind CSS
+- Three.js
+- React Three Fiber
+- Drei
+- Framer Motion
+- React Icons or Lucide React
+- React Router only if multiple routes are genuinely needed
+
+Use modular components and clean architecture.
+
+Suggested structure:
+
+src/
+  components/
+    Navbar.tsx
+    Hero.tsx
+    Scene3D.tsx
+    About.tsx
+    Skills.tsx
+    Projects.tsx
+    Experience.tsx
+    Achievements.tsx
+    Education.tsx
+    Contact.tsx
+    Footer.tsx
+    LoadingScreen.tsx
+  components/3d/
+    FloatingPlanet.tsx
+    ParticleField.tsx
+    OrbitalSystem.tsx
+    InteractiveObjects.tsx
+  data/
+    portfolio.ts
+  hooks/
+  assets/
+  styles/
+  App.tsx
+  main.tsx
+
+You can improve this architecture if necessary.
+
+## 3. HERO SECTION — THE MAIN EXPERIENCE
+
+This is the most important part of the website.
+
+Create a visually stunning full-screen hero section.
+
+Main heading:
+
+"Hi, I'm Arpit Dhumane."
+
+Professional headline:
+
+"Building Digital Experiences at the Intersection of Code & Intelligence."
+
+Supporting text:
+
+"Computer Science Engineering student, Full-Stack Developer, and AI/ML enthusiast passionate about building intelligent applications and solving real-world problems."
+
+Visual composition:
+
+- Place my actual profile photograph prominently in a stylish circular or rounded portrait frame.
+- Use the image from /images/arpit-profile.jpg.
+- Do not generate an alternative face or replace my identity.
+- Create a subtle 3D orbital system around the portrait.
+- Add floating technology symbols or small 3D objects representing software engineering, AI, and development.
+- Use a subtle star-particle background.
+- Introduce depth using lighting and camera movement.
+- Add subtle mouse-responsive parallax.
+- Keep the text highly readable.
+
+CTA buttons:
+
+1. Explore My Work
+2. Download Resume
+
+Include social links:
+
+GitHub: https://github.com/arpitbytes507
+
+LinkedIn: https://www.linkedin.com/in/arpit-dhumane-7a235a278/
+
+The navigation bar should have:
+
+- Home
+- About
+- Skills
+- Projects
+- Experience
+- Achievements
+- Contact
+
+Make navigation smooth-scroll to the appropriate sections.
+
+Create an elegant loading animation, but do not make the user wait unnecessarily.
+
+## 4. ABOUT ME SECTION
+
+Section heading:
+
+"Beyond the Code"
+
+Use a visually interesting two-column layout.
+
+Left side:
+- My profile photograph or an elegant visual.
+- Small decorative technology elements.
+
+Right side:
+Display this introduction:
+
+"I'm Arpit Dhumane, a Computer Science Engineering student at Yeshwantrao Chavan College of Engineering, Nagpur, graduating in June 2027.
+
+I'm passionate about full-stack development, artificial intelligence, machine learning, and building technology that solves practical problems.
+
+I enjoy taking ideas from concept to implementation, developing interactive web applications, integrating intelligent systems, and continuously exploring emerging technologies.
+
+My goal is to grow as a software engineer by contributing to meaningful products and collaborating with ambitious engineering teams."
+
+Include three small highlight cards:
+
+- Full-Stack Development
+- Artificial Intelligence
+- Problem Solving
+
+Do not invent professional employment experience.
+
+## 5. TECHNICAL SKILLS SECTION
+
+Section title:
+
+"My Technical Arsenal"
+
+Organize skills into categories using elegant interactive cards, orbiting icons, or technology clusters.
+
+Programming Languages:
+- Java
+- C++
+- JavaScript
+- Python
+- SQL
+- HTML
+- CSS
+
+Frontend:
+- React
+- Tailwind CSS
+- Bootstrap
+
+Backend:
+- Node.js
+- Express.js
+- Flask
+
+AI / Machine Learning:
+- Hugging Face Transformers
+- PyTorch
+- pandas
+- NumPy
+- Machine Learning
+- NLP
+
+Databases:
+- MongoDB
+- MySQL
+- PostgreSQL
+- Supabase
+- SQLite
+
+Developer Tools:
+- Git
+- GitHub
+- Visual Studio Code
+- Google Colab
+- Postman
+- MySQL Workbench
+- Power BI
+
+Display technologies with recognizable icons wherever available.
+
+Do not use arbitrary skill percentages or fake proficiency scores.
+
+Create hover animations and subtle 3D depth.
+
+## 6. FEATURED PROJECTS SECTION
+
+Section title:
+
+"Things I've Built"
+
+This section should be visually impressive.
+
+Use large interactive project cards with:
+- Project title.
+- Short description.
+- Technology stack.
+- Main features.
+- Project screenshot or designed visual representation.
+- GitHub link, if verified.
+- Live demo link, if available.
+
+Each card should have a subtle 3D tilt effect on hover.
+
+Project 1:
+
+AI Multi-Agent Preventive Healthcare Framework
+
+Technologies:
+React 19, Vite, LangChain, SQLAlchemy, PostgreSQL, SQLite, Ollama, Qwen2.5:3b.
+
+Description:
+A full-stack preventive healthcare application designed for diabetes and endocrine/metabolic risk screening.
+
+Features:
+- User authentication.
+- Health dashboard.
+- Medical PDF report upload.
+- Automated extraction of health parameters.
+- Health-data analysis.
+- Structured analysis history.
+- Configurable health alert thresholds.
+- LLM-assisted patient-facing report generation.
+- Deterministic fallbacks for reliable operation.
+
+Project 2:
+
+Ember — AI-Powered Mental Wellness Companion
+
+Technologies:
+React, PyTorch, Flask, Hugging Face Transformers.
+
+Description:
+An AI-powered mental wellness companion designed to support emotional awareness and provide personalized assistance.
+
+Features:
+- Emoji-based mood tracking.
+- Text-based emotional input.
+- Audio-based input.
+- AI-powered conversational support.
+- Personalized resource recommendations.
+- Community support.
+- Crisis assistance features.
+
+Project 3:
+
+Data Ingestor — Metadata Analyzer
+
+Technologies:
+React, Node.js, Supabase, Vercel.
+
+Description:
+A multi-modal metadata inspection tool that analyzes text, image, and video data.
+
+Features:
+- Supports three data types: text, images, and videos.
+- 100% format detection accuracy as reported in the project evaluation.
+- Reduced manual inspection time by 60%.
+- OAuth authentication.
+- Supabase integration.
+- Backend data management.
+
+Project 4:
+
+Employee Salary Prediction
+
+Technologies:
+Python, Flask, React, Vite, Material UI, Random Forest.
+
+Description:
+A machine learning-powered salary prediction application using employment-related features to estimate salaries.
+
+Features:
+- Random Forest prediction model.
+- Flask API integration.
+- React frontend.
+- Job-title-based predictions.
+- Support for a dataset containing 174 job titles.
+
+Important:
+Do not invent repository URLs or live deployment URLs. Create editable fields in portfolio.ts for missing links. If a project link is unavailable, display the project without a clickable GitHub button.
+
+Use polished visual mockups or custom CSS illustrations when actual screenshots are unavailable. Never pretend that mockups are real application screenshots.
+
+## 7. EXPERIENCE SECTION
+
+Section heading:
+
+"Experience & Learning"
+
+Create a professional timeline.
+
+Experience:
+
+AI Intern
+
+Edunet Foundation
+In collaboration with AICTE & IBM SkillsBuild
+
+June 2025 – July 2025
+Remote
+
+Responsibilities and achievements:
+
+- Established a machine learning-based salary prediction model using Linear Regression and Random Forest.
+- Achieved an R² score of 0.82+.
+- Performed data cleaning, missing-value handling, and categorical encoding.
+- Improved model accuracy by 20% through data preprocessing.
+- Engineered an end-to-end ML pipeline covering preprocessing, feature engineering, training, evaluation, and validation.
+
+Design this section as an animated horizontal or vertical timeline.
+
+## 8. ACHIEVEMENTS & CERTIFICATIONS
+
+Section heading:
+
+"Milestones & Recognition"
+
+Achievement 1:
+
+Changethon 2026 — IIT Roorkee
+
+Participated in a national-level social innovation summit focused on solving real-world societal challenges.
+
+Achievement 2:
+
+Convolve 4.0 — IIT Guwahati
+
+Semi-Finalist in a national-level technical competition, demonstrating problem-solving and innovation skills.
+
+Display these in elegant achievement cards with appropriate visual accents.
+
+Do not invent awards, rankings, or certifications.
+
+## 9. EDUCATION SECTION
+
+Section heading:
+
+"My Academic Journey"
+
+Institution:
+Yeshwantrao Chavan College of Engineering
+
+Degree:
+Bachelor of Technology — Computer Science and Engineering
+
+Location:
+Nagpur, Maharashtra, India
+
+Duration:
+August 2023 – June 2027
+
+Status:
+Currently Pursuing
+
+Create a minimal education timeline with a subtle 3D academic illustration.
+
+Only display academic scores if verified in the resume or explicitly supplied.
+
+## 10. CONTACT SECTION
+
+Section title:
+
+"Let's Build Something Together."
+
+Supporting text:
+
+"I'm always interested in connecting with developers, founders, recruiters, and people working on interesting technology."
+
+Display:
+
+Email: arpit.dhumane@gmail.com
+
+GitHub: https://github.com/arpitbytes507
+
+LinkedIn: https://www.linkedin.com/in/arpit-dhumane-7a235a278/
+
+Phone: +91 7499154957
+
+Include:
+- Email contact button.
+- GitHub button.
+- LinkedIn button.
+- Contact form with name, email, and message.
+- Copy email functionality.
+
+Do not create a fake backend for the contact form. Use a working mailto fallback or a clearly configured service integration. Show validation and submission feedback.
+
+## 11. RESUME DOWNLOAD
+
+My uploaded resume will be located at:
+
+/resume.pdf
+
+Create a prominent Download Resume button in the hero and contact sections.
+
+It must download the actual PDF rather than redirecting to an external page.
+
+## 12. INTERACTIONS AND ANIMATIONS
+
+Implement:
+
+- Smooth scrolling.
+- Scroll-triggered section animations.
+- 3D mouse-responsive elements.
+- Interactive floating particles.
+- Subtle cursor effects on desktop.
+- Hover-responsive project cards.
+- Animated technology icons.
+- Navbar active-section highlighting.
+- Elegant page transitions where appropriate.
+- Back-to-top button.
+- Mobile navigation menu.
+- Custom scrollbar styling.
+
+Animations should feel premium and intentional, not distracting.
+
+Respect prefers-reduced-motion.
+
+## 13. RESPONSIVE DESIGN
+
+The entire website must work perfectly on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile phones.
+
+On mobile:
+- Simplify expensive 3D scenes.
+- Keep the portrait visible.
+- Avoid horizontal overflow.
+- Stack project cards.
+- Maintain readable text.
+- Optimize navigation.
+- Reduce particle counts.
+- Keep buttons touch-friendly.
+
+## 14. PERFORMANCE AND ENGINEERING QUALITY
+
+This is a production-quality website, not just a visual prototype.
+
+Requirements:
+
+- Lazy-load 3D components.
+- Use React Suspense appropriately.
+- Optimize images.
+- Avoid unnecessary dependencies.
+- Prevent excessive re-renders.
+- Implement a graceful fallback if WebGL is unavailable.
+- Provide a lightweight alternative background on mobile.
+- Keep the initial page load fast.
+- Avoid memory leaks in animation loops.
+- Use semantic HTML.
+- Add accessible labels and keyboard navigation.
+- Add appropriate metadata and SEO tags.
+- Add Open Graph metadata.
+- Add a custom favicon.
+- Use reusable components.
+- Keep portfolio content centralized in data/portfolio.ts.
+- Ensure all links work.
+- Ensure there are no console errors.
+
+## 15. DESIGN DETAILS
+
+Use a consistent design system.
+
+Colors:
+- Background: #070B16
+- Secondary background: #0D1425
+- Primary accent: #6C63FF
+- Secondary accent: #00D4FF
+- Text: #F5F7FF
+- Muted text: #9AA6BD
+
+Typography:
+- Use a modern sans-serif font such as Space Grotesk or Inter.
+- Strong heading hierarchy.
+- Spacious layouts.
+- Readable body text.
+
+Use glass effects sparingly, with subtle borders and shadows.
+
+The overall aesthetic should be cinematic, premium, and technically sophisticated.
+
+## 16. IMPLEMENTATION WORKFLOW
+
+Work in phases instead of generating the entire website carelessly.
+
+Phase 1 — Project inspection and planning:
+- Inspect the existing repository.
+- Check existing dependencies and project structure.
+- Identify existing files that can be reused.
+- Create a concise implementation plan.
+- Do not overwrite working configurations unnecessarily.
+
+Phase 2 — Foundation:
+- Configure the design system.
+- Set up reusable components.
+- Build the responsive navbar.
+- Build the hero section.
+- Integrate my profile photograph.
+
+Phase 3 — 3D experience:
+- Implement the Three.js / React Three Fiber scene.
+- Add the orbital system and particles.
+- Add mouse interaction and subtle animation.
+- Implement mobile and WebGL fallbacks.
+
+Phase 4 — Portfolio sections:
+- About.
+- Technical skills.
+- Projects.
+- Experience.
+- Achievements.
+- Education.
+- Contact.
+
+Phase 5 — Polish:
+- Add scroll animations.
+- Improve typography and spacing.
+- Add hover interactions.
+- Optimize loading and responsiveness.
+- Implement SEO and accessibility.
+
+Phase 6 — Testing:
+- Run the project.
+- Fix TypeScript errors.
+- Fix build errors.
+- Test every navigation link.
+- Test resume downloading.
+- Test mobile responsiveness.
+- Check browser console.
+- Verify all contact links.
+- Run the production build.
+
+## 17. IMPORTANT FINAL INSTRUCTIONS
+
+1. Do not generate a basic template.
+2. Prioritize exceptional visual quality.
+3. Do not use fake project information.
+4. Do not invent certifications or employment history.
+5. Do not invent project URLs.
+6. Use my real profile photograph and uploaded resume.
+7. Ensure every section is complete.
+8. Make the portfolio feel like one cohesive digital experience.
+9. Keep code clean, reusable, and maintainable.
+10. Do not leave placeholder text or unfinished sections.
+11. Do not stop after creating the hero section.
+12. Finish the complete website and test it.
